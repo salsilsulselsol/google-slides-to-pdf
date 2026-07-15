@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Output (PDF hasil ekstrak)
+*.pdf
+output*.pdf
+
+# Sistem
+.DS_Store
+.idea/
+.vscode/
